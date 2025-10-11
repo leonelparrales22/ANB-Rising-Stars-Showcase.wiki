@@ -1,9 +1,10 @@
 # Modelos de Arquitectura
 
 Modelos Funcionales:
-- [Modelo de Contexto C4](ArqModeloContexto)
-- [Modelo de Contenedores C4](ArqModeloContenedores)
-- [Modelo de Componentes C4](ArqModeloComponentes)
+- [Diagrama de Contexto C4](ArqModeloContexto)
+- [Diagrama de Contenedores C4](ArqModeloContenedores)
+- [Diagrama de Componentes C4](ArqModeloComponentes)
+- [Diagramas de Secuencia Procesos](ArqModeloSecuencia)
 
 Modelos de Información
 - [Modelo de Datos ER](ArqModeloDatosER)

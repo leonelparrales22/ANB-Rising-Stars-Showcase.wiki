@@ -15,5 +15,7 @@ Integrantes:
 
 ## Semana 1
 
-- [Modelos de arquitectura](ArqModelos)
-- [Backlog de funcionalidades](ReqsBacklogFuncionalidades)
+- [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
+- [Modelos de Aquitectura](ArqModelos)
+- [Documentación de la API](DocsAPI)
+- [Pruebas Postman](DocsPostman)

@@ -1,4 +1,4 @@
-## Backlog de funcionalidades
+## Backlog de Funcionalidades
 
 Backlog de funcionalidades organizadas por feature e historia de usuario.
 

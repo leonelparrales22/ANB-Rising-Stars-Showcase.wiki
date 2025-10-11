@@ -1,5 +1,7 @@
 ### Funcionalidades
 
+* [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
+
 ### Modelos de Arquitectura
 
 * [Diagrama de Contexto C4](ArqModeloContexto)

@@ -2,6 +2,6 @@
 
 ## Entrega 1
 
-Modelo de despliegue para la entrega 1: se despliegan los componentes desarrollados y middleware en el ambiente local en containers Docker.
+Modelo de despliegue para la entrega 1: se muestra el despliegue de los componentes nuevos y middleware como containers Docker en un ambiente local.
 
-<img width="1322" height="641" alt="MISW4204 Proyecto - Modelo de Despliegue v1 0" src="https://github.com/user-attachments/assets/c5912451-ec36-4507-982c-704fad6e55df" />
+<img width="1481" height="802" alt="MISW4204 Proyecto - Modelo de Contexto C4 v1 0" src="https://github.com/user-attachments/assets/a620cb40-fbd7-465e-b647-c6b6bd728893" />

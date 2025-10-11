@@ -1,4 +1,4 @@
-# Proyecto Curso ANB Rising Stars Showcase
+# Proyecto ANB Rising Stars Showcase
 
 Curso: MISW4204 Desarrollo de Aplicaciones en la Nube
 

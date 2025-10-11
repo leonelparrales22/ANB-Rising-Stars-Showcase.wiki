@@ -9,11 +9,11 @@ Integrantes:
 | Nombre                              | Email Uniandes               | Usuario GitHub    |
 | ----------------------------------- | ---------------------------- | ----------------- |
 | Leonel Alexander Parrales Machuca   | l.parrales@uniandes.edu.co   | leonelparrales22  |
-| Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  |                   |
+| Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  | maycolan          |
 | Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co | criscont17        |
 | Danny Zamorano Vallejo              | d.zmorano@uniandes.edu.co    | dzamoranouniandes |
 
 ## Semana 1
 
-- [Arquitectura de la Solución](Arq-Solucion)
-- [Backlog de funcionalidades](Reqs-BacklogHUs)
+- [Modelos de arquitectura](ArqModelos)
+- [Backlog de funcionalidades](ReqsBacklogFuncionalidades)

@@ -1,6 +1,6 @@
 # Modelo de Datos ER
 
-# Entrega 1
+## Entrega 1
 
 Modelo de datos entidad-relación para la entrega 1. Se definen las tablas del sistema en una base de datos relacional PostgreSQL.
 

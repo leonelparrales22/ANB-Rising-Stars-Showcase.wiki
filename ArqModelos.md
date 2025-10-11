@@ -6,7 +6,7 @@ Modelos Funcionales:
 - [Modelo de Componentes C4](ArqModeloComponentes)
 
 Modelos de Información
-- [Modelo de Datos ER](ArqModeloDER)
+- [Modelo de Datos ER](ArqModeloDatosER)
 
 Modelos de Despliegue
 - [Diagrama de Despliegue](ArqModeloDespliegue)

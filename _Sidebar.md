@@ -1,4 +1,4 @@
-### Funcionalidades
+### Requisitos
 
 * [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
 

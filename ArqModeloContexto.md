@@ -4,4 +4,4 @@
 
 Modelo de contexto en C4 definido para la entrega 1.
 
-<img width="1481" height="802" alt="MISW4204 Proyecto - Modelo de Contexto C4 v1 0" src="https://github.com/user-attachments/assets/842cf93f-21e9-42cb-877a-70ec5e2345b6" />
+<img width="1481" height="801" alt="MISW4204 Proyecto - Modelo de Contexto C4 v1 0" src="https://github.com/user-attachments/assets/7441564f-14de-4b3f-8ee2-d51febca2445" />

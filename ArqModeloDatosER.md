@@ -4,7 +4,7 @@
 
 Modelo de datos entidad-relación para la entrega 1. Se definen las tablas del sistema en una base de datos relacional PostgreSQL.
 
-<img width="1561" height="881" alt="MISW4204 Proyecto - Modelo de Datos ER v1 0" src="https://github.com/user-attachments/assets/6a778854-a592-459d-9ef7-a2de263b76ca" />
+<img width="1561" height="1001" alt="MISW4204 Proyecto - Modelo de Datos ER v1 0" src="https://github.com/user-attachments/assets/2e359c74-4fc7-4e5b-a109-4d2891778726" />
 
 Entidades:
 

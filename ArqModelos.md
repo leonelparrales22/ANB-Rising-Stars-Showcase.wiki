@@ -7,7 +7,7 @@ Modelos Funcionales:
 - [Diagramas de Secuencia Procesos](ArqModeloSecuencia)
 
 Modelos de Información
-- [Modelo de Datos ER](ArqModeloDatosER)
+- [Diagrama de Modelo de Datos ER](ArqModeloDatosER)
 
 Modelos de Despliegue
 - [Diagrama de Despliegue](ArqModeloDespliegue)

@@ -2,16 +2,15 @@
 
 * [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
 
-### Modelos de Arquitectura
+### Diagramas de Arquitectura
 
 * [Diagrama de Contexto C4](ArqModeloContexto)
 * [Diagrama de Contenedores C4](ArqModeloContenedores)
 * [Diagrama de Componentes C4](ArqModeloComponentes)
-* [Modelo de Datos ER](ArqModeloDatosER)
+* [Diagrama de Modelo de Datos](ArqModeloDatosER)
 * [Diagrama de Despliegue](ArqModeloDespliegue)
-* [Diagramas de Secuencia Procesos](ArqModeloSecuencia)
+* [Diagramas de Secuencia Procesamiento](ArqModeloSecuencia)
 
-### Documentación
+### Documentación de la API
 
-* [Documentación de la API](DocsAPI)
-* [Pruebas Postman](DocsPostman)
+* [Documentación API](DocsAPI)

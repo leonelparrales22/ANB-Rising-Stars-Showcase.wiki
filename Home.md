@@ -18,4 +18,3 @@ Integrantes:
 - [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
 - [Modelos de Aquitectura](ArqModelos)
 - [Documentación de la API](DocsAPI)
-- [Pruebas Postman](DocsPostman)

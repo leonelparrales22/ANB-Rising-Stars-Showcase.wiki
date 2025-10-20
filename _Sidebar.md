@@ -14,3 +14,6 @@
 ### Documentación de la API
 
 * [Documentación API](DocsAPI)
+* [Videos Entregas](DocsVideosEntregas)
+* [Reportes Pruebas](DocsReportesPruebas)
+* [Reportes SonarQube](DocsReportesSonarQube)

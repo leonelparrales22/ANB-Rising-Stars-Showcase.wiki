@@ -18,3 +18,6 @@ Integrantes:
 - [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
 - [Modelos de Aquitectura](ArqModelos)
 - [Documentación de la API](DocsAPI)
+- [Videos Entregas](DocsVideosEntregas)
+- [Reportes Pruebas](DocsReportesPruebas)
+- [Reportes SonarQube](DocsReportesSonarQube)

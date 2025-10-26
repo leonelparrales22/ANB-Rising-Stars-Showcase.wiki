@@ -1,5 +1,15 @@
 # Modelo de Componentes
 
+## Entrega 2
+
+Modelo de componentes C4 actualizado para la entrega 2.
+
+<img width="1441" height="881" alt="MISW4204 Proyecto - Diagrama Components v2 0 drawio" src="https://github.com/user-attachments/assets/f725998e-e2c5-4fbf-8a86-3c35b38f79f0" />
+
+Cambios:
+- Se cambia al protocolo de comunicación `NFS` desde los containers `Servicio FastAPI` y `Worker Celery` hacia el container `Almacén de Videos`.
+- Se realizan pequeños cambios en las descripciones del diagrama.
+
 ## Entrega 1
 
 Modelo de componentes C4 de la entrega 1 donde se muestran los módulos internos de los componentes de aplicación desarrollados y su interacción con los contenedores de datos:

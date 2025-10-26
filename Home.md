@@ -13,11 +13,14 @@ Integrantes:
 | Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co | criscont17        |
 | Danny Zamorano Vallejo              | d.zmorano@uniandes.edu.co    | dzamoranouniandes |
 
-## Semana 1
+## Entrega 1
 
-- [Backlog de Funcionalidades](ReqsBacklogFuncionalidades)
-- [Modelos de Aquitectura](ArqModelos)
+- [Backlog de funcionalidades](ReqsBacklogFuncionalidades)
+- [Modelos de arquitectura](ArqModelos)
 - [Documentación de la API](DocsAPI)
-- [Videos de Presentación de las Entregas](DocsVideosEntregas)
-- [Reportes de Pruebas Realizadas](DocsReportesPruebas)
-- [Reportes de SonarQube](DocsReportesSonarQube)
+- [Videos de presentación entrega 1](DocsVideosEntregas)
+
+## Entrega 2
+
+- [Modelos de arquitectura actualizados](ArqModelos)
+- [Videos de presentación entrega 2](DocsVideosEntregas)

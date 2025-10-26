@@ -11,9 +11,7 @@
 * [Diagrama de Despliegue](ArqModeloDespliegue)
 * [Diagramas de Secuencia Procesamiento](ArqModeloSecuencia)
 
-### Documentación de la API
+### Documentación
 
 * [Documentación API](DocsAPI)
 * [Videos Entregas](DocsVideosEntregas)
-* [Reportes Pruebas](DocsReportesPruebas)
-* [Reportes SonarQube](DocsReportesSonarQube)

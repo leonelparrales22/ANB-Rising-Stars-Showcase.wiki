@@ -1,5 +1,15 @@
 # Modelo de Contexto C4
 
+## Entrega 2
+
+Modelo de contexto en C4 actualizado para la entrega 2.
+
+<img width="1481" height="802" alt="MISW4204 Proyecto - Diagrama Contexto v1 0 drawio" src="https://github.com/user-attachments/assets/07ad208b-7bbb-43f3-be67-10db95eb2d26" />
+
+Cambios:
+- No hay cambios de sistemas o actores.
+- Solo pequeñas correcciones en las descripciones.
+
 ## Entrega 1
 
 Modelo de contexto en C4 definido para la entrega 1.

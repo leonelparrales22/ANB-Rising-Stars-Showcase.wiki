@@ -1,8 +1,19 @@
 # Modelo de Contenedores
 
+## Entrega 2
+
+Modelo contenedores C4 actualizado para la entrega 2.
+
+<img width="1441" height="1281" alt="MISW4204 Proyecto - Diagrama Containers v2 0 drawio" src="https://github.com/user-attachments/assets/089362dc-272b-4cb9-a1ef-e398aa9aa449" />
+
+Cambios:
+- Se cambia tecnología del container `Almacén de Videos` por `NFS`.
+- Se cambia al protocolo de comunicación `NFS` desde los containers `Servicio FastAPI` y `Worker Celery` hacia el container `Almacén de Videos`.
+- Se realizan pequeños cambios en las descripciones del diagrama.
+
 ## Entrega 1
 
-Modelo contenedores C4 de la entrega 1  donde se muestran todos los contenedores de aplicación, datos y middleware que hacen parte del `Sistema ANB RSS`.
+Modelo contenedores C4 de la entrega 1 donde se muestran todos los contenedores de aplicación, datos y middleware que hacen parte del `Sistema ANB RSS`.
 - Contenedores de aplicaciones: `Servicio Fast API` y `Worker Celery`.
 - Contenedores de datos: `Base de Datos Principal`, `Cola Video Por Procesar`, `Almacén de Videos`.
 - Contenedores middleware: `API Gateway NGINX`

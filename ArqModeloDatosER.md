@@ -1,6 +1,16 @@
 # Modelo de Datos ER
 
+## Entrega 3
+
+Modelo de datos de la entrega 3.
+
+<img width="1561" height="1001" alt="MISW4204 Proyecto - Diagrama Modelo de Datos v1 0" src="https://github.com/user-attachments/assets/5574b526-8174-471c-b413-f89efa74e88a" />
+
+Cambios: Ninguno.
+
 ## Entrega 2
+
+Modelo de datos de la entrega 2.
 
 <img width="1561" height="1001" alt="MISW4204 Proyecto - Diagrama Modelo de Datos v1 0" src="https://github.com/user-attachments/assets/5574b526-8174-471c-b413-f89efa74e88a" />
 
@@ -10,7 +20,7 @@ Cambios:
 
 ## Entrega 1
 
-Modelo de datos entidad-relación para la entrega 1. Se definen las tablas del sistema en una base de datos relacional PostgreSQL.
+Modelo de datos entidad-relación para la entrega 1 donde se definen las tablas del sistema en una base de datos relacional PostgreSQL.
 
 <img width="1561" height="1001" alt="MISW4204 Proyecto - Modelo de Datos ER v1 0" src="https://github.com/user-attachments/assets/2e359c74-4fc7-4e5b-a109-4d2891778726" />
 

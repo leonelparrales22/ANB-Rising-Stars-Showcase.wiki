@@ -1,5 +1,17 @@
 # Modelo de Despliegue
 
+## Entrega 3
+
+Modelo de despliegue actualizado para la entrega 3 donde se muestra el setup del ALB y Auto Scaling para la capa web y el storage de videos en S3.
+
+<img width="1402" height="1601" alt="MISW4204 Proyecto - Diagrama Despliegue v3 0 drawio" src="https://github.com/user-attachments/assets/f47f6b13-bea1-4c52-bef9-181237c61f03" />
+
+## Entrega 2
+
+Modelo de despliegue actualizado para la entrega 2 donde se muestra el setup de las instancias EC2 y la instancia RDS PostgreSQL.
+
+<img width="1442" height="1402" alt="MISW4204 Proyecto - Diagrama Deployment v2 0 draw io" src="https://github.com/user-attachments/assets/97a99279-0e42-4687-8099-87fb00beb37e" />
+
 ## Entrega 1
 
 Modelo de despliegue para la entrega 1 donde se muestra el despliegue de los componentes nuevos y middleware como containers Docker en un ambiente local.

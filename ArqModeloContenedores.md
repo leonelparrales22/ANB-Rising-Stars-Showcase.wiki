@@ -1,5 +1,15 @@
 # Modelo de Contenedores
 
+## Entrega 3
+
+Modelo contenedores C4 actualizado para la entrega 3.
+
+<img width="1442" height="1281" alt="MISW4204 Proyecto - Diagrama Containers C4 v3 0" src="https://github.com/user-attachments/assets/951a0080-0dfb-45ba-88a5-a78a424c4ef6" />
+
+Cambios:
+- Se cambia tecnología del container `Almacén de Videos` por `S3 Bucket`.
+- Se cambia al protocolo de comunicación `HTTPS` desde los containers `Servicio FastAPI` y `Worker Celery` hacia el container `Almacén de Videos`.
+
 ## Entrega 2
 
 Modelo contenedores C4 actualizado para la entrega 2.

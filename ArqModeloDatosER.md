@@ -15,8 +15,8 @@ Modelo de datos de la entrega 2.
 <img width="1561" height="1001" alt="MISW4204 Proyecto - Diagrama Modelo de Datos v1 0" src="https://github.com/user-attachments/assets/5574b526-8174-471c-b413-f89efa74e88a" />
 
 Cambios:
-- No hay columnas nuevas o cambios mayores.
-- Solo se corrigen nombres de columnas y notas.
+- No hay columnas o tablas nuevas.
+- Solo se corrigen nombres de columnas y algunas notas.
 
 ## Entrega 1
 

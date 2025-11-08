@@ -24,3 +24,8 @@ Integrantes:
 
 - [Modelos de arquitectura actualizados](ArqModelos)
 - [Videos de presentación entrega 2](DocsVideosEntregas)
+
+## Entrega 3
+
+- [Modelos de arquitectura actualizados](ArqModelos)
+- [Videos de presentación entrega 3](DocsVideosEntregas)

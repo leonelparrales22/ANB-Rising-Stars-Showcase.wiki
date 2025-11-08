@@ -4,7 +4,7 @@
 
 Modelo de despliegue actualizado para la entrega 3 donde se muestra el setup del ALB y Auto Scaling para la capa web y el storage de videos en S3.
 
-<img width="1402" height="1601" alt="MISW4204 Proyecto - Diagrama Despliegue v3 0 drawio" src="https://github.com/user-attachments/assets/f47f6b13-bea1-4c52-bef9-181237c61f03" />
+<img width="1401" height="1481" alt="MISW4204 Proyecto - Diagrama Despliegue v3 0 drawio" src="https://github.com/user-attachments/assets/727d572d-4515-4d16-a665-dc763bc1da11" />
 
 Cambios:
 - Se despliega un ALB para la capa web.

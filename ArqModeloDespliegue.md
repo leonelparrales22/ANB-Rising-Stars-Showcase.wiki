@@ -1,16 +1,27 @@
 # Modelo de Despliegue
 
+## Entrega 4
+
+Modelo de despliegue actualizado para la entrega 4 donde se muestra configuración del Auto Scaling para la capa worker y el reemplazo de `RabbitMQ Server` por una cola en Amazon SQS.
+
+<img width="1402" height="1521" alt="MISW4204 Proyecto - Diagrama Despliegue v4 0 drawio" src="https://github.com/user-attachments/assets/ed5ea8bf-0c91-4a99-b406-fa9e2a240864" />
+
+Cambios:
+- Se crea un Auto Scaling Group para la capa worker, el cual escala los `Worker Servers`.
+- Se despliega un SQS Queue para la `Cola de Videos Por Procesar` como reemplazo del `RabbitMQ Server`.
+- Se actualiza el protocolo de comunicación **HTTPS** desde los `Web Servers` y `Worker Servers` hacia SQS Queue `Cola de Videos Por Procesar`.
+
 ## Entrega 3
 
-Modelo de despliegue actualizado para la entrega 3 donde se muestra el setup del ALB y Auto Scaling para la capa web y el storage de videos en S3.
+Modelo de despliegue actualizado para la entrega 3 donde se realiza el setup de un ALB y Auto Scaling Group para la capa web, y se reemplaza el `NFS Server` por un Bucket S3 para el almacenamiento de videos.
 
 <img width="1401" height="1481" alt="MISW4204 Proyecto - Diagrama Despliegue v3 0 drawio" src="https://github.com/user-attachments/assets/727d572d-4515-4d16-a665-dc763bc1da11" />
 
 Cambios:
-- Se despliega un ALB para la capa web.
-- Se crear un Auto Scaling Group para la capa web.
+- Se despliega un ALB para para la capa web.
+- Se crea un Auto Scaling Group para la capa web, el cual escala los `Web Servers`.
 - Se despliega un Bucket S3 `Storage Videos` y se eliminar el servidor NFS `NFS Server`.
-- Se actualiza el protocolo de comunicación `HTTPS` desde los `Web Server` y `Worker Server` hacia el Bucket S3 `Storage Videos`.
+- Se actualiza el protocolo de comunicación **HTTPS** desde los `Web Server` y `Worker Server` hacia el Bucket S3 `Storage Videos`.
 
 ## Entrega 2
 

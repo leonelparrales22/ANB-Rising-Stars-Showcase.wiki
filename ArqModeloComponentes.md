@@ -1,5 +1,15 @@
 # Modelo de Componentes
 
+## Entrega 4
+
+Modelo de componentes C4 actualizado para la entrega 4.
+
+<img width="1442" height="881" alt="MISW4204 Proyecto - Diagrama Components C4 v4 0 drawio" src="https://github.com/user-attachments/assets/798d74f0-e276-4fbd-8406-3ebf331933db" />
+
+Cambios:
+- Se cambia tecnología del container `Cola de Videos Por Procear` por `SQS Queue`.
+- Se cambia al protocolo de comunicación `HTTPS` desde los containers `Servicio FastAPI` y `Worker Celery` hacia el container `Cola de Videos Por Procesar`.
+
 ## Entrega 3
 
 Modelo de componentes C4 actualizado para la entrega 3.

@@ -1,12 +1,16 @@
 # Modelo de Datos ER
 
-## Entrega 3
+## Entrega 4
 
-Modelo de datos de la entrega 3.
+No hay cambios en el modelo de datos para la entrega 4.
 
 <img width="1561" height="1001" alt="MISW4204 Proyecto - Diagrama Modelo de Datos v1 0" src="https://github.com/user-attachments/assets/5574b526-8174-471c-b413-f89efa74e88a" />
 
-Cambios: Ninguno.
+## Entrega 3
+
+No hay cambios en el modelo de datos para la entrega 3.
+
+<img width="1561" height="1001" alt="MISW4204 Proyecto - Diagrama Modelo de Datos v1 0" src="https://github.com/user-attachments/assets/5574b526-8174-471c-b413-f89efa74e88a" />
 
 ## Entrega 2
 

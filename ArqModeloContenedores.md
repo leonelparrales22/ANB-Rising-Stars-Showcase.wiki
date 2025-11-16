@@ -4,7 +4,7 @@
 
 Modelo contenedores C4 actualizado para la entrega 4.
 
-<img width="1441" height="1281" alt="MISW4204 Proyecto - Diagrama Containers C4 v4 0" src="https://github.com/user-attachments/assets/16da4331-5b2e-4c64-9757-7a9f9cafa0b8" />
+<img width="1441" height="1281" alt="MISW4204 Proyecto - Diagrama Containers C4 v4 0" src="https://github.com/user-attachments/assets/341100b5-3028-4a56-9215-8e25d73c7d73" />
 
 Cambios:
 - Se cambia tecnología del container `Cola de Videos Por Procear` por `SQS Queue`.

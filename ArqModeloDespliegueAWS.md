@@ -12,4 +12,4 @@ Las Subnets privadas tienen los nodos worker del **Cluster ECS** manejados por A
 
 Se configura auto scaling para los ECS Services de `api-anbrss` y `worker-anbrss` manejando hasta 3 instancias usando la métricas de `AverageCPUUtilization` con threshold de 50%. Los ECS Services permiten configurar el ALB con rutas y Target Groups que apunten hacia los ECS Tasks, además del auto scaling.
 
-<img width="1402" height="1281" alt="MISW4204 Proyecto - Diagramas Despliegue v5 0_20251118 drawio" src="https://github.com/user-attachments/assets/e805dfbd-fc29-4540-bb17-c1f917f0401b" />
+<img width="1501" height="1501" alt="MISW4204 Proyecto - Diagramas Despliegue AWS v5 0_20251122 drawio" src="https://github.com/user-attachments/assets/61b461d6-4aa2-4abd-90b4-c15a28c9c32e" />

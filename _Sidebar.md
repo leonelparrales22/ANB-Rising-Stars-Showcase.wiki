@@ -8,7 +8,8 @@
 * [Diagrama de Contenedores C4](ArqModeloContenedores)
 * [Diagrama de Componentes C4](ArqModeloComponentes)
 * [Diagrama de Modelo de Datos](ArqModeloDatosER)
-* [Diagrama de Despliegue](ArqModeloDespliegue)
+* [Diagrama de Despliegue AWS](ArqModeloDespliegueAWS)
+* [Diagrama de Despliegue UML](ArqModeloDespliegue)
 * [Diagramas de Secuencia Procesamiento](ArqModeloSecuencia)
 
 ### Documentación

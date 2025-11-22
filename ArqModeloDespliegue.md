@@ -1,5 +1,17 @@
 # Modelo de Despliegue
 
+## Entrega 5
+
+Modelo de despliegue actualizado para la entrega 5 donde se configura un cluster ECS 2 con nodos EC2 manejados donde se despliegan los containers de `Service FastAPI` y `Worker Celery`. El resto de componentes se conservan.
+
+<img width="1402" height="1281" alt="MISW4204 Proyecto - Diagramas Despliegue v5 0_20251118 drawio" src="https://github.com/user-attachments/assets/e805dfbd-fc29-4540-bb17-c1f917f0401b" />
+
+Cambios:
+- Se crea un Cluster ECS con Worker Nodes en 3 AZs.
+- Se despliegan los container `Service FastAPI` y `Worker Celery` como ECS Services.
+- Se configura el ECS Service de `Service FastAPI` para que sea accesible desde el `Web Load Balancer`.
+- Se configura Auto Scaling para los ECS Services de `Service FastAPI` y `Worker Celery`.
+
 ## Entrega 4
 
 Modelo de despliegue actualizado para la entrega 4 donde se muestra configuración del Auto Scaling para la capa worker y el reemplazo de `RabbitMQ Server` por una cola en Amazon SQS.

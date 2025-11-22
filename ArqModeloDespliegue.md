@@ -1,8 +1,8 @@
-# Modelo de Despliegue
+# Modelo de Despliegue UML
 
 ## Entrega 5
 
-Modelo de despliegue actualizado para la entrega 5 donde se configura un cluster ECS 2 con nodos EC2 manejados donde se despliegan los containers de `Service FastAPI` y `Worker Celery`. El resto de componentes se conservan.
+Modelo de despliegue actualizado para la entrega 5 donde se configura un Cluster ECS con nodos EC2 manejados donde se despliegan los containers de `Service FastAPI` y `Worker Celery`. El resto de componentes se conservan.
 
 <img width="1402" height="1281" alt="MISW4204 Proyecto - Diagramas Despliegue v5 0_20251118 drawio" src="https://github.com/user-attachments/assets/e805dfbd-fc29-4540-bb17-c1f917f0401b" />
 

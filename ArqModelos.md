@@ -10,4 +10,5 @@ Modelos de Información
 - [Diagrama de Modelo de Datos ER](ArqModeloDatosER)
 
 Modelos de Despliegue
-- [Diagrama de Despliegue](ArqModeloDespliegue)
+- [Diagrama de Despliegue AWS](ArqModeloDespliegueAWS)
+- [Diagrama de Despliegue UML](ArqModeloDespliegue)

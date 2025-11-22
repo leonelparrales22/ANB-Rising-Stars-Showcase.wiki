@@ -8,7 +8,7 @@ Se tienen **3 AZs** en la región `us-east-1` y un diseño de de redes con **3 S
 
 Las Subnets públicas también tienen instancias del **Application Load Balancer** configurado para recibir peticiones por el puerto 80 y redirigir peticiones hacia los ECS Tasks de `api-anbrss` (Service FastAPI).
 
-Las Subnets privadas tienen los nodos worker del **Cluster ECS** manejados por AWs, donde se despliegan los ECS Tasks `api-anbrss` y `worker-anbrss`. También tienen la instancia de RDS PostgreSQL en 1 sola AZ.
+Las Subnets privadas tienen los nodos worker del **Cluster ECS** manejados por AWs, donde se despliegan los ECS Tasks `api-anbrss` y `worker-anbrss`. También tienen la instancia de RDS PostgreSQL en 1 sola AZ `us-east-1b`.
 
 Se configura auto scaling para los ECS Services de `api-anbrss` y `worker-anbrss` manejando hasta 3 instancias usando la métricas de `AverageCPUUtilization` con threshold de 50%. Los ECS Services permiten configurar el ALB con rutas y Target Groups que apunten hacia los ECS Tasks, además del auto scaling.
 
